@@ -11,10 +11,10 @@
 
 ---
 
-I'm a full-stack engineer with 4+ years of engineering experience and 5 years of deep banking operations expertise — I bring both the technical depth of an engineer and the domain fluency of someone who's worked inside financial institutions. Currently building production-grade applications at **TD Securities**, and independently developing **[Dascet](https://dascet-app.vercel.app)**, a fintech platform that helps Canadians discover the right financial tools for their goals.
+I'm a full-stack engineer with 4+ years of engineering experience and 5 years of deep banking operations expertise — I bring both the technical depth of an engineer and the domain fluency of someone who's worked inside financial institutions. Currently building production-grade applications at **TD Securities**, and, as a self-directed learning project, built the **[Dascet AI Engine](https://dascet-ai-engine-production.up.railway.app/)**, an AI product-matching engine for a financial product finder in development.
 
 - 🏦 **Software Engineer** @ TD Securities — React, TypeScript, Java, shared component library
-- 🚀 **Solo Developer** @ Dascet — fintech SaaS, full-stack, Next.js + Supabase
+- 🚀 **Solo Developer** @ Dascet AI Engine — AI agent, vector search, evals · TypeScript + Claude + pgvector
 - 🌱 Currently deepening: **system design**, **React Query**, **CI/CD**, and **AI integrations**
 - 📍 Based in Toronto · Open to full-stack engineering roles at product-driven companies
 
@@ -49,12 +49,12 @@ I'm a full-stack engineer with 4+ years of engineering experience and 5 years of
 
 ## 🌟 Featured Projects
 
-### [Dascet](https://github.com/tomie-s/dascet) — Financial Tool Discovery Platform
-> *Helping Canadians find the right financial products for their life stage and goals*
+### [Dascet AI Engine](https://github.com/tomie-s/dascet-ai-engine) — Financial Product Matching
+> *Describe your situation in plain language and get matching products to compare*
 
-A full-stack fintech platform built independently from the ground up. Features a quiz-based matching algorithm, user tool lists, ratings & reviews, and a community contributor model.
+A self-directed learning project for a financial product finder in development. A bounded Claude Haiku agent searches pgvector embeddings over 200+ curated financial products, can ask one clarifying question, and only returns products its own searches found, each with a short neutral reason. Checked by a 43-case eval suite including adversarial prompt-injection cases. [Live demo ↗](https://dascet-ai-engine-production.up.railway.app/)
 
-`React.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Vitest`
+`TypeScript` `Hono` `Claude API` `Voyage AI` `Supabase` `pgvector` `pytest`
 
 ---
 
