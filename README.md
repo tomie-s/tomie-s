@@ -11,12 +11,15 @@
 
 ---
 
-I'm a full-stack engineer with 4+ years of engineering experience and 5 years of deep banking operations expertise — I bring both the technical depth of an engineer and the domain fluency of someone who's worked inside financial institutions. Currently building production-grade applications at **TD Securities**, and, as a self-directed learning project, built the **[Dascet AI Engine](https://dascet-ai-engine-production.up.railway.app/)**, an AI product-matching engine for a financial product finder in development.
+I'm a full-stack engineer who spent five years inside banking operations before moving into software, so I build with both the technical depth of an engineer and the domain fluency of someone who's worked inside financial institutions. I'm now focused on applied AI engineering: retrieval, agents, and the evaluation work that makes them trustworthy.
 
-- 🏦 **Software Engineer** @ TD Securities — React, TypeScript, Java, shared component library
-- 🚀 **Solo Developer** @ Dascet AI Engine — AI agent, vector search, evals · TypeScript + Claude + pgvector
-- 🌱 Currently deepening: **system design**, **React Query**, **CI/CD**, and **AI integrations**
-- 📍 Based in Toronto · Open to full-stack engineering roles at product-driven companies
+Currently building production-grade applications at TD Securities. On my own time I built the [Dascet AI Engine](https://github.com/tomie-s/dascet-ai-engine), an AI product-matching engine for financial product discovery. It covers embeddings and pgvector search over 205 curated financial tools, an LLM reasoning layer, and a documented evaluation harness.
+
+* 🏦 Software Engineer @ TD Securities: React, TypeScript, Java, shared component library
+* 🚀 Independent project: Dascet AI Engine, built with TypeScript, Hono, Claude, Voyage AI embeddings, Supabase pgvector, and Railway
+* 📜 Microsoft Certified: Azure AI Fundamentals (AI-901) and Azure AI Apps and Agents Developer Associate (AI-103)
+* 🌱 Currently deepening: Python, agent orchestration, and RAG/agent evaluation
+* 📍 Ontario, Canada · Open to remote full-stack and AI engineering roles at product-driven companies
 
 ---
 
