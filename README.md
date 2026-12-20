@@ -55,7 +55,7 @@ Currently building production-grade applications at TD Securities. On my own tim
 ### [Dascet AI Engine](https://github.com/tomie-s/dascet-ai-engine) — Financial Product Matching
 > *Describe your situation in plain language and get matching products to compare*
 
-A self-directed learning project for a financial product finder in development. A bounded Claude Haiku agent searches pgvector embeddings over 200+ curated financial products, can ask one clarifying question, and only returns products its own searches found, each with a short neutral reason. Checked by a 43-case eval suite including adversarial prompt-injection cases. [Live demo ↗](https://dascet-ai-engine-production.up.railway.app/)
+A self-directed learning project for a financial product finder in development. A bounded Claude Haiku agent searches pgvector embeddings over 200+ curated financial products, can ask one clarifying question, and only returns products its own searches found, each with a short neutral reason. Checked by a 43-case eval suite including adversarial prompt-injection cases.
 
 `TypeScript` `Hono` `Claude API` `Voyage AI` `Supabase` `pgvector` `pytest`
 
